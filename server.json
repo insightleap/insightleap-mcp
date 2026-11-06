@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.insightleap/insightleap",
+  "title": "InsightLeap",
+  "description": "Read-only Amazon seller and vendor data: buy box, 3P offers, MAP breaches, content changes, sales.",
+  "version": "1.0.0",
+  "websiteUrl": "https://insightleap.com/mcp",
+  "icons": [
+    {
+      "src": "https://insightleap.com/logo-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.insightleap.com/mcp"
+    }
+  ]
+}
