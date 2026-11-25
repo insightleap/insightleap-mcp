@@ -17,7 +17,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://app.insightleap.com/mcp"
+      "url": "https://mcp.insightleap.com/mcp"
     }
   ]
 }

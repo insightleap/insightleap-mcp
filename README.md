@@ -2,9 +2,9 @@
 
 Read-only access to your Amazon Vendor Central and Seller Central data in InsightLeap, for Claude, ChatGPT, Claude Code and any MCP client.
 
-- **Server URL:** `https://app.insightleap.com/mcp` (Streamable HTTP)
+- **Server URL:** `https://mcp.insightleap.com/mcp` (Streamable HTTP)
 - **Sign-in:** OAuth with your InsightLeap login, or a personal token from Account Settings > API Access
-- **Docs:** [app.insightleap.com/api/docs](https://app.insightleap.com/api/docs)
+- **Docs:** [insightleap.com/docs/api](https://insightleap.com/docs/api)
 - **About:** [insightleap.com/mcp](https://insightleap.com/mcp)
 
 InsightLeap hosts the server. This repository holds its listing metadata (`server.json` for the MCP registry, `.mcp.json` for clients that read one), not source code.
@@ -28,19 +28,19 @@ Every tool is read-only, and each person sees only the accounts and data their r
 
 ## Connect
 
-**Claude (claude.ai and Claude Desktop):** Settings > Connectors > Add custom connector, paste `https://app.insightleap.com/mcp`, then Connect, sign in to InsightLeap and Allow.
+**Claude (claude.ai and Claude Desktop):** Settings > Connectors > Add custom connector, paste `https://mcp.insightleap.com/mcp`, then Connect, sign in to InsightLeap and Allow.
 
-**ChatGPT:** Settings > Apps & Connectors, create a custom connector (some plans need developer mode first), paste `https://app.insightleap.com/mcp` and choose OAuth.
+**ChatGPT:** Settings > Apps & Connectors, create a custom connector (some plans need developer mode first), paste `https://mcp.insightleap.com/mcp` and choose OAuth.
 
 **Claude Code:**
 
 ```bash
-claude mcp add --transport http insightleap https://app.insightleap.com/mcp
+claude mcp add --transport http insightleap https://mcp.insightleap.com/mcp
 ```
 
 Then run `/mcp` in Claude Code to sign in.
 
-**Scripts and other agents:** create a personal token under Account Settings > API Access and send it as `Authorization: Bearer <token>`. The same tools are served as a REST API under `https://app.insightleap.com/api/v1`; see the [API docs](https://app.insightleap.com/api/docs).
+**Scripts and other agents:** create a personal token under Account Settings > API Access and send it as `Authorization: Bearer <token>`. The same tools are served as a REST API under `https://api.insightleap.com/v1`; see the [API docs](https://insightleap.com/docs/api).
 
 ## Support
 

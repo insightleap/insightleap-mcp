@@ -2,7 +2,7 @@
   "mcpServers": {
     "insightleap": {
       "type": "http",
-      "url": "https://app.insightleap.com/mcp"
+      "url": "https://mcp.insightleap.com/mcp"
     }
   }
 }
