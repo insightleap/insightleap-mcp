@@ -1,0 +1,25 @@
+{
+  "identifier": "insightleap",
+  "name": "InsightLeap",
+  "version": "1.0.0",
+  "description": "Read-only Amazon Vendor Central and Seller Central data from InsightLeap: buy box history, third-party offers, MAP breaches, listing content changes, Insight Engine findings and sales.",
+  "author": "InsightLeap",
+  "authorUrl": "https://insightleap.com",
+  "homepage": "https://insightleap.com/mcp",
+  "category": "business",
+  "cloudEndpoint": "https://mcp.insightleap.com/mcp",
+  "icon": "https://insightleap.com/logo-512.png",
+  "tags": ["amazon", "vendor-central", "seller-central", "ecommerce", "analytics"],
+  "tools": [
+    { "name": "list_accounts", "description": "The Amazon accounts you can read, with the tools your role allows on each." },
+    { "name": "list_products", "description": "An account's products, with tags, price floors and ceilings." },
+    { "name": "get_content_changes", "description": "Listing content changes Amazon.com showed, with old and new values." },
+    { "name": "get_buy_box_history", "description": "Who held the buy box on each crawl, at what price, and the status for your account." },
+    { "name": "get_offer_history", "description": "Third-party offers by seller, price, condition and fulfillment." },
+    { "name": "get_price_breaches", "description": "Sellers pricing below your MAP floor, above your ceiling or past your discount threshold." },
+    { "name": "get_product_sales", "description": "Per-product sales, traffic, inventory and ads by week or month." },
+    { "name": "get_account_sales", "description": "Account totals by week or month." },
+    { "name": "get_insights", "description": "Insight Engine findings with dollar estimates and remedies." },
+    { "name": "get_asin_overview", "description": "One ASIN: product, latest buy box, offers, content changes, findings and sales." }
+  ]
+}

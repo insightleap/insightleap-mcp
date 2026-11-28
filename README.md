@@ -7,7 +7,7 @@ Read-only access to your Amazon Vendor Central and Seller Central data in Insigh
 - **Docs:** [insightleap.com/docs/api](https://insightleap.com/docs/api)
 - **About:** [insightleap.com/mcp](https://insightleap.com/mcp)
 
-InsightLeap hosts the server. This repository holds its listing metadata (`server.json` for the MCP registry, `.mcp.json` for clients that read one), not source code.
+InsightLeap hosts the server. This repository holds its listing metadata, not source code: `server.json` for the MCP registry, `lhm.plugin.json` for LobeHub, and `.mcp.json` for clients that read one.
 
 ## What it reads
 

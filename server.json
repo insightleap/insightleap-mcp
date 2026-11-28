@@ -3,6 +3,10 @@
   "name": "com.insightleap/insightleap",
   "title": "InsightLeap",
   "description": "Read-only Amazon seller and vendor data: buy box, 3P offers, MAP breaches, content changes, sales.",
+  "repository": {
+    "url": "https://github.com/insightleap/insightleap-mcp",
+    "source": "github"
+  },
   "version": "1.0.0",
   "websiteUrl": "https://insightleap.com/mcp",
   "icons": [
