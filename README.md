@@ -1,6 +1,6 @@
 # InsightLeap MCP server
 
-Read-only access to your Amazon Vendor Central and Seller Central data in InsightLeap, for Claude, ChatGPT, Claude Code and any MCP client.
+Read-only access to your Amazon Vendor Central data in InsightLeap (Buy Box history, third-party offers, MAP breaches, listing content changes and sales), for Claude, ChatGPT, Claude Code and any MCP client. Seller Central accounts work too.
 
 - **Server URL:** `https://mcp.insightleap.com/mcp` (Streamable HTTP)
 - **Sign-in:** OAuth with your InsightLeap login, or a personal token from Account Settings > API Access
@@ -9,7 +9,7 @@ Read-only access to your Amazon Vendor Central and Seller Central data in Insigh
 
 InsightLeap hosts the server. This repository holds its listing metadata, not source code: `server.json` for the MCP registry, `lhm.plugin.json` for LobeHub, and `.mcp.json` for clients that read one.
 
-## What it reads
+## Tools
 
 Every tool is read-only, and each person sees only the accounts and data their role in InsightLeap allows.
 
@@ -31,6 +31,19 @@ Every tool is read-only, and each person sees only the accounts and data their r
 **Claude (claude.ai and Claude Desktop):** Settings > Connectors > Add custom connector, paste `https://mcp.insightleap.com/mcp`, then Connect, sign in to InsightLeap and Allow.
 
 **ChatGPT:** Settings > Apps & Connectors, create a custom connector (some plans need developer mode first), paste `https://mcp.insightleap.com/mcp` and choose OAuth.
+
+**Any client that reads an `mcpServers` config:**
+
+```json
+{
+  "mcpServers": {
+    "insightleap": {
+      "type": "http",
+      "url": "https://mcp.insightleap.com/mcp"
+    }
+  }
+}
+```
 
 **Claude Code:**
 
